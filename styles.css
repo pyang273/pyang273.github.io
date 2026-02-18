@@ -1,0 +1,101 @@
+/* Your CSS goes here! */
+/* =========================
+   I love golden and white so I used those colors for this css style page :)
+   ========================= */
+
+:root {
+  --bg: #fffaf0;          
+  --card: #ffffff;        
+  --text: #1f1f1f;        
+  --muted: #6b6b6b;       
+  --accent: #c9a227;      
+  --accent-dark: #9c7c16; 
+  --border: rgba(0, 0, 0, 0.12);
+}
+
+/* 1) Base */
+body {
+  background: linear-gradient(180deg, #ffffff, var(--bg));
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.7;
+}
+
+/* 2) Header */
+.site-header {
+  background: #ffffff;
+  border-bottom: 2px solid rgba(201, 162, 39, 0.35);
+}
+
+/* 3) Title & tagline */
+.site-title {
+  font-size: 1.9rem;
+  letter-spacing: 0.3px;
+}
+
+.tagline {
+  color: var(--muted);
+}
+
+/* 4) Nav bar */
+.site-nav {
+  background: rgba(201, 162, 39, 0.08);
+  border-top: 1px solid rgba(201, 162, 39, 0.25);
+}
+
+/* 5) Nav links */
+.nav-link-custom {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid transparent;
+  transition: 0.15s ease;
+}
+
+.nav-link-custom:hover {
+  border-color: rgba(201, 162, 39, 0.55);
+  background: rgba(201, 162, 39, 0.12);
+  color: var(--accent-dark);
+}
+
+/* 6) Card look? */
+.card-like {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* 7) Headings */
+h2 {
+  margin-bottom: 0.6rem;
+  font-weight: 800;
+  color: var(--accent-dark);
+}
+
+/* 8) Links */
+a {
+  color: var(--accent-dark);
+  font-weight: 600;
+}
+
+a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* 9) Table readasbility */
+table {
+  color: var(--text);
+}
+
+.table > :not(caption) > * > * {
+  background-color: #ffffff;
+}
+
+/* 10) Footer */
+footer {
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  padding-top: 0.5rem;
+}
+
